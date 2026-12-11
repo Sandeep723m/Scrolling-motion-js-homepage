@@ -1,8 +1,14 @@
-# Shopify Editions · Winter ’26
+# Winter ’26 React Preview
 
-A local React project recovered from the published [Winter ’26 Renaissance Edition](https://www.shopify.com/editions/winter2026). The edition page, navigation, dialogs and chapter scenes have editable JSX under `src/react`. The original HTML and Remix loader data provide the initial page that these modules hydrate.
+A local React adaptation of the published [Shopify Winter ’26 Renaissance Edition](https://www.shopify.com/editions/winter2026). The edition page, navigation, dialogs and chapter scenes have editable JSX under `src/react`. The captured HTML and Remix loader data provide the initial page that these modules hydrate.
 
-**Compact edition:** JavaScript, fonts, WASM, and selected scene assets are bundled. Other media and models load from their original Shopify CDN URLs. Use the full ZIP for the larger local asset set.
+The local snapshot includes JavaScript, fonts, WASM, and selected scene assets. Other media and models load from their original CDN URLs.
+
+## Rights and reuse
+
+The source edition is credited to Shopify. Shopify and other rights holders retain their respective rights in the branding, code, artwork, fonts, media, and other materials included or referenced here.
+
+For public hosting or redistribution, use materials you own or have permission to use for that purpose. Replace materials outside the scope of your permission, and preserve any notices or credits required by the applicable terms. For Shopify branding, consult the [Shopify trademark guidelines](https://www.shopify.com/legal/trademarks).
 
 ## Run on a Mac
 
