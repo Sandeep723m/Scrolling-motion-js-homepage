@@ -1,0 +1,512 @@
+{
+  "/media/cdn.shopify.com/b/shopify-brochure2-assets/3ee238256136fcfdfca35decbd44d0d4.woff2": {
+    "url": "https://cdn.shopify.com/b/shopify-brochure2-assets/3ee238256136fcfdfca35decbd44d0d4.woff2",
+    "bytes": 24792,
+    "sha256": "5904b1b055387fa028fb281ddb784bf5e3280b4f183b722518bc5b979ddbbd6c"
+  },
+  "/media/cdn.shopify.com/b/shopify-brochure2-assets/49a57a6e59f6a50f0627418abeb58fec.woff2": {
+    "url": "https://cdn.shopify.com/b/shopify-brochure2-assets/49a57a6e59f6a50f0627418abeb58fec.woff2",
+    "bytes": 30440,
+    "sha256": "2d422f232ac308d9145692e1bcb2c2ce4001c94a0bcfc4f266429a75529971ba"
+  },
+  "/media/cdn.shopify.com/b/shopify-brochure2-assets/389d4f8566b3b9cbe083b682c7fabf06.woff2": {
+    "url": "https://cdn.shopify.com/b/shopify-brochure2-assets/389d4f8566b3b9cbe083b682c7fabf06.woff2",
+    "bytes": 15572,
+    "sha256": "a134619d95955fb4e38d30bb2736374640bce55340a0d3c7b576c27ae212e6bc"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/SidekickScene.theatre-project-state_14_910d17ff-f5fb-4da0-920e-1b66f8d229b3.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/SidekickScene.theatre-project-state_14_910d17ff-f5fb-4da0-920e-1b66f8d229b3.json?v=1787919817",
+    "bytes": 52459,
+    "sha256": "51b60f6d3744ea11ee8663d53c662a14adf240a217524e51450625aa77dc778a"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/63ac5b514230f82a/EW26_Sidekick_251208_compressed-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/63ac5b514230f82a/EW26_Sidekick_251208_compressed-optimized.glb",
+    "bytes": 499776,
+    "sha256": "662cdea6238f602436c32fd50c6e9561c8332864da88d381f6b1e98df524b503"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/EW26_Sidekick_bg_stars-optimized_89d84022-03c9-4267-bb0f-71a26f688511.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/EW26_Sidekick_bg_stars-optimized_89d84022-03c9-4267-bb0f-71a26f688511.ktx2?v=1787919997",
+    "bytes": 195607,
+    "sha256": "936d014e9e91bea417b2c460502f3e775206f0210a4211f06cc357c84504f8c2"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/6c9b3bf2f335a314/EW26_Sidekick_251207v4_compressed-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/6c9b3bf2f335a314/EW26_Sidekick_251207v4_compressed-optimized.glb",
+    "bytes": 491520,
+    "sha256": "7394cb9c541d6b693bf284dac9027c422ba6d8128fe1f07efbf1ec972fc6facd"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/f6baf7645c1fa52e/EW26_Sidekick_bg_stars-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/f6baf7645c1fa52e/EW26_Sidekick_bg_stars-optimized.glb",
+    "bytes": 245908,
+    "sha256": "9fc58d5d612f4b9155f827532e9ed8678d787bd10e0eec1fb1f2196a9248874d"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Sidekick_desktop.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Sidekick_desktop.ktx2?v=1787919785",
+    "bytes": 219826,
+    "sha256": "d409777f83f3cf688d594e30a1779ababf3ca975ea019f6b29a1fabbd05dcb5e"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Sidekick_2x.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Sidekick_2x.ktx2?v=1787919788",
+    "bytes": 150645,
+    "sha256": "fc02dc90c01bdce5814bde08762dd268a1841cae9b6c64a1682db0ca366df012"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/pulse_12_10.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/pulse_12_10.riv?v=1787919821",
+    "bytes": 141831,
+    "sha256": "be902d638f5cfe0b4a2b1942657100dddabea1ccb63919cf4630a142a27c7428"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u95_12_1_v5.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u95_12_1_v5.riv?v=1787919396",
+    "bytes": 9369,
+    "sha256": "e8250a5ee5a2ccc10e1a097dd8102e6c721e1508c2919a1ce48f71cb7043f2c1"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/apps_2_12_9_v2.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/apps_2_12_9_v2.riv?v=1787919808",
+    "bytes": 148314,
+    "sha256": "828246c4a4d80fc3b395ec1ffae6d65a93f5605b0e8d48679868785aa6842c58"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/apps_3_12_9_v2.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/apps_3_12_9_v2.riv?v=1787919806",
+    "bytes": 139985,
+    "sha256": "6b400f253965ac3bd471f3eb0c65b7ae5d896d35815d0c9bf776ef3ffa2cb71e"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/apps_4_12_9.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/apps_4_12_9.riv?v=1787919808",
+    "bytes": 90114,
+    "sha256": "38bb77d33dc11d56acb420a4edd57b9924af4555e3e545fc7a1a764d66d4cc4d"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/apps_1_12_16.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/apps_1_12_16.riv?v=1787919997",
+    "bytes": 95661,
+    "sha256": "2a133887b4ea7b6d7f53e78d6cb470d411e6b72b140add4f1967769ece7f5a83"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/apps_5_12_9_v2.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/apps_5_12_9_v2.riv?v=1787919809",
+    "bytes": 124115,
+    "sha256": "dadf1fd049b2c1fb78cb9e7bd3cf3b25b4f846668633cd22cc6176d5213d3621"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/flow_12_9.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/flow_12_9.riv?v=1787919786",
+    "bytes": 54988,
+    "sha256": "cf747564e9da9a5f878597d6b1942c73243657592bdfa793d4a957254c9f6dff"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u7_12_16.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u7_12_16.riv?v=1787919996",
+    "bytes": 80492,
+    "sha256": "86c3cb63457e462f9803c7b79637a851f23ec1f09152cd7100412c043b05d7bc"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u2_12_10.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u2_12_10.riv?v=1787919821",
+    "bytes": 81034,
+    "sha256": "d252ed51a88693d4263268224882c7f0e5b59decc96327e74e6d6d3dd923f75b"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/themes_12_9_v9.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/themes_12_9_v9.riv?v=1787919802",
+    "bytes": 87249,
+    "sha256": "01c6497772fd167346008642c7b374c03eac3803ecab1d276aac7de62b2e021a"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u8_12_10.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u8_12_10.riv?v=1787919821",
+    "bytes": 97554,
+    "sha256": "92bdeb310a1698d59b815f59633d48db24b4768dde4b3628dde86165b99ed4a0"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u6_12_9_v2.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u6_12_9_v2.riv?v=1787919794",
+    "bytes": 81001,
+    "sha256": "fbdf8f3d322707021b35c7d114e40cd642f7f4d671e54e50a1572cbc8ac4633a"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u16_12_9_v3.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u16_12_9_v3.riv?v=1787919794",
+    "bytes": 22237,
+    "sha256": "09fd9cd5d693f56f7f0df8472994de5b31d759f0e169bbe73886d3e7aecf6314"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u15_12_9_v2.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u15_12_9_v2.riv?v=1787919794",
+    "bytes": 124185,
+    "sha256": "aaedb1723bc8aaa611b7497765dca0b7e32068eecbff8761b45395b5e0bad49a"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u5_12_9.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u5_12_9.riv?v=1787919769",
+    "bytes": 23958,
+    "sha256": "aa4bc82597591493ba664208e7b7aba4e29bf08ff37e0a5e0c4c46b8a76bbb8f"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/AgenticScene.theatre-project-state.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/AgenticScene.theatre-project-state.json?v=1787920786",
+    "bytes": 44272,
+    "sha256": "7e0bbb09e91c95739d22ade354b9ce9d1dfa78db686a3999fd5ca024a592db55"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/bba83c9869d8879f/Agentic_fg_251209_compressed-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/bba83c9869d8879f/Agentic_fg_251209_compressed-optimized.glb",
+    "bytes": 287540,
+    "sha256": "82d329b6d1632470c473e7dcef08efdbf21e69a10650031ff9e48f4ead2ba878"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Agentic_Bg_windowscene-optimized.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Agentic_Bg_windowscene-optimized.ktx2?v=1787919797",
+    "bytes": 429321,
+    "sha256": "c65669104d2380f03627504fbe5421d2eedcd0a8a8661ec1ae3d6a679e2e7bf3"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/9567eaad495dfa3f/Rigged_Book_CS_Animated_V5_compressed-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/9567eaad495dfa3f/Rigged_Book_CS_Animated_V5_compressed-optimized.glb",
+    "bytes": 134996,
+    "sha256": "f29a180ec4b81d87e696c0de2e9ecb4205e19529844abfa89450f51d9d289ecb"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/510af84586abddc1/EW26_Agentic_Props_251209v5_compressed-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/510af84586abddc1/EW26_Agentic_Props_251209v5_compressed-optimized.glb",
+    "bytes": 191324,
+    "sha256": "99c31edca3c913e8997e3ae7225c9c331f629c98e78577232f1b42d497806bfc"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Agentic_2x.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Agentic_2x.ktx2?v=1787919788",
+    "bytes": 123174,
+    "sha256": "b3790059252eb8def0332a8751b54668c7ad20d26387a2f6178a70b96b846e88"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/chatgpt_12_10_v5.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/chatgpt_12_10_v5.riv?v=1787919829",
+    "bytes": 59426,
+    "sha256": "783ff098c90506ecd5630334c1605baa100b3c2f9816dd63fcb172f48ee5b1e0"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/OnlineScene.theatre-project-state_1_5a646934-a79e-49ac-80a9-825d8a3fb221.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/OnlineScene.theatre-project-state_1_5a646934-a79e-49ac-80a9-825d8a3fb221.json?v=1787919820",
+    "bytes": 44735,
+    "sha256": "3d9eb4c414f57f8574137d247aa6a1e7b23c329be9812c6c0a192bddc1fceb38"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/46aedb6ec0619620/EW26_Online_251209v3_compressed-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/46aedb6ec0619620/EW26_Online_251209v3_compressed-optimized.glb",
+    "bytes": 736028,
+    "sha256": "9f0f8dc0abec3a3edb3f15f5e8c6a4a3780f82373f698d9f39a154aae104b321"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Online_bg-brighter_251201v2-optimized_5cdbdf82-dff0-40c9-8c76-111f92afc5ee.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Online_bg-brighter_251201v2-optimized_5cdbdf82-dff0-40c9-8c76-111f92afc5ee.ktx2?v=1787919739",
+    "bytes": 258721,
+    "sha256": "9fa9eab196c772134adf0c3cb3c639d007472f0970dd09b91cb94f37f434c804"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/online_db748f47-57c8-459c-92a5-266918bb9a26.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/online_db748f47-57c8-459c-92a5-266918bb9a26.json?v=1787919810",
+    "bytes": 178,
+    "sha256": "a427b37bb6415e41af2c9f11d6d7b392ef640530f7e4b55b5e154df070548f6d"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Online_2x.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Online_2x.ktx2?v=1787919788",
+    "bytes": 149576,
+    "sha256": "a7b5d28c1e042a5ed002574719710b03df63f351faacde341f27c9b0951f23a9"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/rollouts_12_9_v2.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/rollouts_12_9_v2.riv?v=1787919794",
+    "bytes": 78122,
+    "sha256": "5b3c874d36366efd661f4abd17b7571332e1985e234cdcdb0705230861787507"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/RetailScene.theatre-project-state-cs-251209v2_b28f3c6c-7ab6-4036-9ac4-9f48df3024f0.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/RetailScene.theatre-project-state-cs-251209v2_b28f3c6c-7ab6-4036-9ac4-9f48df3024f0.json?v=1787919819",
+    "bytes": 66653,
+    "sha256": "29a0c5f11188c63f80dbc47d2ba5d38296bee3541a9ab46097d0d8c0d9ac403e"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/9eeb64e8194faa39/POS_V53_environment_251209v2_compressed-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/9eeb64e8194faa39/POS_V53_environment_251209v2_compressed-optimized.glb",
+    "bytes": 890072,
+    "sha256": "44c52485c10067ef8a1921abff012fa5f6c5a025ff01a98a6b917c3464a852af"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/e51a31d48a973f83/POS_v53_Hub_251208v2_compressed-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/e51a31d48a973f83/POS_v53_Hub_251208v2_compressed-optimized.glb",
+    "bytes": 325252,
+    "sha256": "7517e702e33e83e33015371d48b90c5295ac708ca116d9ea602e0e3f61e505df"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/2f9637a8c00c276d/Retail_mg_251205v2_compressed-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/2f9637a8c00c276d/Retail_mg_251205v2_compressed-optimized.glb",
+    "bytes": 807564,
+    "sha256": "d6520ed66ef13cc4a6bfe4e39d9b9d4dc8d0d5759c5c4ebd9d47e134a2c54c38"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/retail_a6fc6047-2df6-4784-9112-b75c8a92ac02.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/retail_a6fc6047-2df6-4784-9112-b75c8a92ac02.json?v=1787919788",
+    "bytes": 184,
+    "sha256": "8f6d8efa3f91aa76296a0e3bdc35b7593b11f40eb895571e9220afce76edf755"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Retail_2x.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Retail_2x.ktx2?v=1787919788",
+    "bytes": 125865,
+    "sha256": "1efd92f576db23788e700402723bce5dfdcb7561e31bb22b002021f4a00599a1"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u113_12_9.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u113_12_9.riv?v=1787919794",
+    "bytes": 29739,
+    "sha256": "c75f5d25a3614bacf7fe75bdcb482c6df3a9a0710408cc8238275db7fe2efea4"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/MarketingScene.theatre-project-state_12.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/MarketingScene.theatre-project-state_12.json?v=1787919811",
+    "bytes": 34969,
+    "sha256": "8bef3a154f7e126d799a690b1d2ddb10a9cfc5fda6deded73fc64bc5197e27a7"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/2e684892a34b58b8/EW26_Marketing_251209v4_compressed-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/2e684892a34b58b8/EW26_Marketing_251209v4_compressed-optimized.glb",
+    "bytes": 442256,
+    "sha256": "92aa4145634e41e33a6b4ba46df0f7eccb64d013c16c9a13dc5b89cca24573c6"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Marketing_bg_retouched_v3-optimized.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Marketing_bg_retouched_v3-optimized.ktx2?v=1787919787",
+    "bytes": 251007,
+    "sha256": "21022290f46e314e29700349080e9db3a33e60374477a1f91fac8ac0e33e9140"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/marketing.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/marketing.json?v=1787919789",
+    "bytes": 178,
+    "sha256": "ed869a3f78817a51ded8c26ba85da1d58549fc18ae2ca3ef793ebb1c311c5981"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Marketing_2x.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Marketing_2x.ktx2?v=1787919788",
+    "bytes": 151853,
+    "sha256": "0fcb04c1f177fc6de217e80639359d0d2c1c0160e48661323e34642e35e8919b"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/CheckoutScene.theatre-project-state_13.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/CheckoutScene.theatre-project-state_13.json?v=1787919821",
+    "bytes": 23319,
+    "sha256": "5c89b01062a0bfda5e3522d38548988332c9483c825b09f3795947d2f3123cdc"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/f889c7c758e60536/EW26_Checkout_251209_compressed-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/f889c7c758e60536/EW26_Checkout_251209_compressed-optimized.glb",
+    "bytes": 569548,
+    "sha256": "a697862e0fd8c066feb10eb9259b15c89bac55f4ffc5ff7a07eddf0dca94ff64"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Checkout_bg_diffuse-optimized.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Checkout_bg_diffuse-optimized.ktx2?v=1787919790",
+    "bytes": 434754,
+    "sha256": "50956be75854b8c1d5de480f7ec78f5a2f3d4d630edefb22e748681c85a86772"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Checkout_2x.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Checkout_2x.ktx2?v=1787919788",
+    "bytes": 148218,
+    "sha256": "1542fb8ec1f5249206ae521f9baed66bd705f2a3ee42df5a107ff8663de38e09"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u132_12_9_v10.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u132_12_9_v10.riv?v=1787919811",
+    "bytes": 55220,
+    "sha256": "651e9da6fdc7fcdd2dd8bd8f92ef16b6262040ef7b9f3476c568d072987596f6"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/OperationsScene.theatre-project-state_8.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/OperationsScene.theatre-project-state_8.json?v=1787919818",
+    "bytes": 33455,
+    "sha256": "09817ee608b3d9cad42f555843f5e6d400f071fc9877f8879dd91050a8a172a7"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Operations_bg_diffuse-optimized.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Operations_bg_diffuse-optimized.ktx2?v=1787919789",
+    "bytes": 102414,
+    "sha256": "7351b6678dfd59fee548e2e6186b820535befb157ea57107da065354ec259c1f"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/0337cd9bc6d18b55/Renaissance_Globe_251209v2-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/0337cd9bc6d18b55/Renaissance_Globe_251209v2-optimized.glb",
+    "bytes": 81684,
+    "sha256": "220e6719a876e31f946e30dc197b935830bf7514112e0af91ecf0af2e44ca0e7"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/769326e346db969d/Operations_bg_diffuse-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/769326e346db969d/Operations_bg_diffuse-optimized.glb",
+    "bytes": 126580,
+    "sha256": "b3abaf3648375f24a48c497aee469fee7dac0c76c493cf0091434569ab71b3a7"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Operation_2x.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Operation_2x.ktx2?v=1787919788",
+    "bytes": 129719,
+    "sha256": "895b03dde814d242c2dff582d0a2facb3477c3b70a353cc7fdab086f7fb12a7c"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u151_12_9_v5.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u151_12_9_v5.riv?v=1787919794",
+    "bytes": 154227,
+    "sha256": "fb4884b04eebbdc238214ad8ed7acbeaa0d5261c5ebe1cfc1c7bba055e8365d1"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/ShopAppScene.theatre-project-state_8.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/ShopAppScene.theatre-project-state_8.json?v=1787919812",
+    "bytes": 18379,
+    "sha256": "1712583b964c7b77aad9c06f8519480efa8ad56cdd5b2762486d1d45c780aaba"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/ShopApp_bg_diffuse-optimized.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/ShopApp_bg_diffuse-optimized.ktx2?v=1787919790",
+    "bytes": 149734,
+    "sha256": "7272a1d7b3cd77fee7ef6e70ece4043dee8bff60c690cab9ba45cf497fbe49d2"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Shopapp_2x.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Shopapp_2x.ktx2?v=1787919788",
+    "bytes": 133329,
+    "sha256": "de3c22ef1785f96c41a5cfe0079800f922c2fc41e83e4786b3fb342c07466234"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u82_12_2.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u82_12_2.riv?v=1787919418",
+    "bytes": 27245,
+    "sha256": "945c2e19645a200641fe767a554862eb082879f9b1cdd4498f25cf247fc4de4b"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/B2BScene.theatre-project-state_4.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/B2BScene.theatre-project-state_4.json?v=1787919812",
+    "bytes": 17949,
+    "sha256": "80528263f94a91dd1c88e7b12f3d424c7649fc60926e509d239d1ee52380a9d7"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_B2B_2x.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_B2B_2x.ktx2?v=1787919788",
+    "bytes": 138189,
+    "sha256": "f22eb8196df321de16e1be330a81fbf793e2ff381b5e96c82e4e745e687880ec"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u172_12_9.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u172_12_9.riv?v=1787919794",
+    "bytes": 18077,
+    "sha256": "e11551dc6a7266d70a7624aa2955ce11debd08a200f6a972fa1f6c3519cc53c4"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/FinanceScene.theatre-project-state_7.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/FinanceScene.theatre-project-state_7.json?v=1787919808",
+    "bytes": 15261,
+    "sha256": "614ca578a2b83f020acc4123b75eeb5816e7543ce3f36b46d1d0aed84f643224"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Finance_bg-optimized.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Finance_bg-optimized.ktx2?v=1787919790",
+    "bytes": 134776,
+    "sha256": "762665428c0ab13f103ad75f0fcb91d86531bbc1ac252ae305e0211698f0fe81"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/340659b51fac6b47/Finance_bg_diffuse-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/340659b51fac6b47/Finance_bg_diffuse-optimized.glb",
+    "bytes": 139488,
+    "sha256": "221c8d0c92d28a316e56b6f051b7f088874e2bc2384e43516c772df708f74207"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Finance_2x.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Finance_2x.ktx2?v=1787919788",
+    "bytes": 151584,
+    "sha256": "81f3a5a6f840ef8604991e8cc441da79d06c53e5eb8df78a5a9bc43620ff78ca"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/ShippingScene.theatre-project-state_12.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/ShippingScene.theatre-project-state_12.json?v=1787919820",
+    "bytes": 28979,
+    "sha256": "492d339bca5ce162a999280edc1934dd444ed935fcc5c7079212af4bf72a77be"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Shipping_bg_diffuse-optimized.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Shipping_bg_diffuse-optimized.ktx2?v=1787919790",
+    "bytes": 154767,
+    "sha256": "46789e0e9f1cb7b1e1b58fcfd7570eb346ca2db6067ba1bede2c74f98927f518"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Shipping_2x.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Shipping_2x.ktx2?v=1787919788",
+    "bytes": 130846,
+    "sha256": "ad098ccd381cdb53e6f964f5089e3c9c18d9215538252ec793fb492613686f72"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/DeveloperScene.theatre-project-state_5.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/DeveloperScene.theatre-project-state_5.json?v=1787919812",
+    "bytes": 50001,
+    "sha256": "a1cad4bab2fafab911a549fa985e40017edab5df0e9b2a4cf3e4a352708481d0"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Developer_bg_diffuse-optimized.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Developer_bg_diffuse-optimized.ktx2?v=1787919790",
+    "bytes": 165861,
+    "sha256": "23347d6c527a6e3a63945141032ad07052f778a06d2ba7bd395e3246892cd6d8"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Developer_2x.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Developer_2x.ktx2?v=1787919788",
+    "bytes": 155355,
+    "sha256": "2ff923d875cf45beaf49fefa37ab8afdd4a282e3b34a84a465722637ec330f7b"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/dev_dash_12_8.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/dev_dash_12_8.riv?v=1787919740",
+    "bytes": 87533,
+    "sha256": "4490fa62d4747a54e077bce6491a751bd9251c029360c002b724c6418d4d69c8"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/u200_12_9.riv": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/u200_12_9.riv?v=1787919768",
+    "bytes": 57106,
+    "sha256": "307eaaccc78befabe76aa13ee1799797f15c62fc6d91d88310b4ea3750a80b4d"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/HeroScene.theatre-project-state_15.json": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/HeroScene.theatre-project-state_15.json?v=1787919811",
+    "bytes": 50279,
+    "sha256": "2f500579b87384b69ec22e967afe47eca88af84fb24d302ca8e8d70e7725fa76"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/843b7bb45340b0c3/EW26_Hero_251207v3_compressed-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/843b7bb45340b0c3/EW26_Hero_251207v3_compressed-optimized.glb",
+    "bytes": 1080492,
+    "sha256": "8327666e89e89ad28e33ec35f382e4d3a1c01b5a0942225215ade1e0ca73fb8e"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Hero-bg-hires-optimized.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Hero-bg-hires-optimized.ktx2?v=1787919794",
+    "bytes": 265821,
+    "sha256": "76e69d61c30fd18da7be829e1b404ef1a08bb9d474a2f1b4cd794ff114036c58"
+  },
+  "/media/editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/51718f8b2d221d54/EW26_Hero_251205_compressed-optimized.glb": {
+    "url": "https://editions-winter-2026.myshopify.com/cdn/shop/3d/models/o/51718f8b2d221d54/EW26_Hero_251205_compressed-optimized.glb",
+    "bytes": 1015816,
+    "sha256": "6ce046024a44186640d29618f99a8cfd667bfdae6ed6f66ba15595351fa4c00e"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Hero_2x.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Fallback_Mobile_Hero_2x.ktx2?v=1787919788",
+    "bytes": 144273,
+    "sha256": "02d2963e4d414384c34e674813440b86512b43406f28e511e3499609059d8d78"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/Hero_desktop.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/Hero_desktop.ktx2?v=1787919785",
+    "bytes": 225983,
+    "sha256": "aeb27986cd473689453ffcb81d66e009d6b34046bdeef07113c0dfd4cbe6d3be"
+  },
+  "/media/cdn.shopify.com/3d/models/362039553a5d18aa/coin-reduced.glb": {
+    "url": "https://cdn.shopify.com/3d/models/362039553a5d18aa/coin-reduced.glb",
+    "bytes": 77800,
+    "sha256": "7845d5b8bf1e05e8f628f367e274da8fe2713307853fc2e8ba7d0ed462f888a0"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/studio_small_09_1k.pmrem.ktx2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/studio_small_09_1k.pmrem.ktx2?v=1765211412",
+    "bytes": 465458,
+    "sha256": "9bef1112f38222b67f77d6956e3369b6746e3a33ef5345d3fbba9250a8037d08"
+  },
+  "/media/cdn.shopify.com/b/shopify-brochure2-assets/5949cd393a8375a896fd0a9b74307666.woff2": {
+    "url": "https://cdn.shopify.com/b/shopify-brochure2-assets/5949cd393a8375a896fd0a9b74307666.woff2",
+    "bytes": 67188,
+    "sha256": "e258e19ddb65c1c159d7034230cdd91a474aa60f750c58682105e722a1231b89"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/NotoSansJP-Regular-subset.woff2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/NotoSansJP-Regular-subset.woff2?v=1764102274",
+    "bytes": 126096,
+    "sha256": "e5b1ac4e0d11c7402d039e16263c0785c5623e5af8e4ccbc77f1ab404b70ad6e"
+  },
+  "/media/cdn.shopify.com/s/files/1/0951/3130/4218/files/NotoSansJP-Bold-subset.woff2": {
+    "url": "https://cdn.shopify.com/s/files/1/0951/3130/4218/files/NotoSansJP-Bold-subset.woff2?v=1764102275",
+    "bytes": 128460,
+    "sha256": "14685c2bd102c90f3b95fc55e24763ac629b873ccd88337fc0e3b1af8761d946"
+  },
+  "/media/cdn.shopify.com/s/files/1/0711/3431/4719/files/5949cd393a8375a896fd0a9b74307666.woff2": {
+    "url": "https://cdn.shopify.com/s/files/1/0711/3431/4719/files/5949cd393a8375a896fd0a9b74307666.woff2?v=1738959228",
+    "bytes": 67188,
+    "sha256": "e258e19ddb65c1c159d7034230cdd91a474aa60f750c58682105e722a1231b89"
+  },
+  "/media/cdn.shopify.com/b/shopify-brochure2-assets/c7940dc3df669ae1f3849427d60e196f.ttf": {
+    "url": "https://cdn.shopify.com/b/shopify-brochure2-assets/c7940dc3df669ae1f3849427d60e196f.ttf",
+    "bytes": 25176,
+    "sha256": "1bbc844acce2168e683ad38d808c266f98c5bc5b5a2a6636606d4847e7f7dcc8"
+  },
+  "/media/cdn.shopify.com/b/shopify-brochure2-assets/5e4f1f9da7ccc96243038d38075551e9.ttf": {
+    "url": "https://cdn.shopify.com/b/shopify-brochure2-assets/5e4f1f9da7ccc96243038d38075551e9.ttf",
+    "bytes": 30440,
+    "sha256": "35c24b118b5331a55dd056520385697c6e5d631daeaccdb20881bf30ebbea978"
+  },
+  "/media/cdn.shopify.com/b/shopify-brochure2-assets/7afd6fda87d6d8283f25b009dcd0d423.ttf": {
+    "url": "https://cdn.shopify.com/b/shopify-brochure2-assets/7afd6fda87d6d8283f25b009dcd0d423.ttf",
+    "bytes": 15600,
+    "sha256": "d6dead4a7252dad53ebbbe02752877a20213acc2892267dda93e3b455f558efb"
+  },
+  "/runtime/basis/basis_transcoder.js": {
+    "url": "https://cdn.jsdelivr.net/npm/three@0.172.0/examples/jsm/libs/basis/basis_transcoder.js",
+    "bytes": 57529,
+    "sha256": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1"
+  },
+  "/runtime/basis/basis_transcoder.wasm": {
+    "url": "https://cdn.jsdelivr.net/npm/three@0.172.0/examples/jsm/libs/basis/basis_transcoder.wasm",
+    "bytes": 527333,
+    "sha256": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a"
+  },
+  "/runtime/draco/draco_decoder.wasm": {
+    "url": "https://www.gstatic.com/draco/versioned/decoders/1.5.6/draco_decoder.wasm",
+    "bytes": 285747,
+    "sha256": "c55a594e8ffd18426d36b27fea9618af3df5e173640a3e56d46f09d76f0574f2"
+  },
+  "/runtime/draco/draco_wasm_wrapper.js": {
+    "url": "https://www.gstatic.com/draco/versioned/decoders/1.5.6/draco_wasm_wrapper.js",
+    "bytes": 58763,
+    "sha256": "e8049906ef3f8f75d3456c22a3f31bfdfe5b5b5bd09ccdec613b9e9a49d554d8"
+  },
+  "/runtime/draco/draco_decoder.js": {
+    "url": "https://www.gstatic.com/draco/versioned/decoders/1.5.6/draco_decoder.js",
+    "bytes": 719410,
+    "sha256": "30e4d486fa020737af10e3c56197693e5b904bdc05b8bfa5d7b06751dec6da04"
+  },
+  "/runtime/rive/rive.wasm": {
+    "url": "https://unpkg.com/@rive-app/webgl2@2.37.2/rive.wasm",
+    "bytes": 2317066,
+    "sha256": "663270d2450cdff216ee85532a5267dbe5773110fbeb36aca0a115d4c06d53f4"
+  }
+}
